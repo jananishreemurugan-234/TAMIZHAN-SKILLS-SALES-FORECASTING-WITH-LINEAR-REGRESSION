@@ -21,14 +21,14 @@ In this project, we use historical chocolate sales data to train a predictive mo
 ### Dataset Requirements
 The dataset used contains the following columns:
 
-Column Name    	Description
+Column Name  -  	Description
 
-Date	          Transaction date
-Product	        Chocolate product sold
-Boxes Shipped	  Number of units shipped
-Amount	        Total revenue generated
-Quantity	      Cleaned version of Boxes Shipped
-Revenue	        Cleaned version of Amount column
+Date	     -     Transaction date
+Product	   -    Chocolate product sold
+Boxes Shipped	-  Number of units shipped
+Amount	   -     Total revenue generated
+Quantity	 -     Cleaned version of Boxes Shipped
+Revenue	   -     Cleaned version of Amount column
 
 
 The dataset may contain missing values and needs cleaning before modeling.
